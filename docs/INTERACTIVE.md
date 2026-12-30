@@ -39,7 +39,7 @@ node tools/serve.mjs       # then open http://localhost:8080 in Chrome, Edge, or
 
 ```sh
 bash sim/build.sh native   # needs clang++
-sim/build/test             # 270 measurements -> sim/test/results.json
+sim/build/test             # 273 measurements -> sim/test/results.json
 ```
 
 For the WebAssembly build, install Emscripten and run `bash sim/build.sh wasm`.

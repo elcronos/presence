@@ -27,7 +27,7 @@
 Nothing here was measured on a physical object.
 
 ## Validation
-`sim/build/test` runs 270 measurements in 18 groups; results are in `sim/test/results.json`. **267 are within their limit, 3 are not, all in fast walking:** cadence 139.0/min (limit 138), step length 0.777 m (0.80 or more), midstance knee 26.1° (20 or less).
+`sim/build/test` runs 273 measurements in 18 groups; results are in `sim/test/results.json`. **270 are within their limit, 3 are not, all in fast walking:** cadence 139.0/min (limit 138), step length 0.777 m (0.80 or more), midstance knee 26.1° (20 or less).
 
 | Required test | Key results |
 |---|---|
