@@ -59,10 +59,11 @@ On a Mac with an Apple chip, use `film/mac.sh setup` and `film/mac.sh film` to r
 | What | Where it was timed | Time |
 |---|---|---|
 | One finished picture, 1600 px wide | 4-core CPU | 10 to 15 minutes |
+| A tiny test of the whole film, 640 x 360 | 4-core CPU | 52 minutes |
 | The whole film in 4K | MacBook Pro, M1 Max, 64 GB | about 8 hours |
 | The whole film in 4K | 4-core CPU, lower settings | about 18 hours |
 
-The film can be stopped and started again. Finished pictures are kept. For a small, quick version: `W=1280 H=720 KEYW=1280 SPP=16 film/make.sh film`.
+The film can be stopped and started again. Finished pictures are kept. To check that everything works before a long render, make the tiny test first: `W=640 H=360 KEYW=640 SPP=2 film/make.sh film`.
 
 ## Use the prompts
 

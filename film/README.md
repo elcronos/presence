@@ -27,7 +27,7 @@ film/make.sh film        # the whole film, 3840 x 2160, with sound
 | `SECONDS_` | 30 | Length |
 | `VIEW` | `tour` | The walk: `tour`, or the earlier `garden` and `indoors` |
 
-Quick look: `W=1280 H=720 KEYW=1280 SPP=16 film/make.sh film`.
+Tiny test of every step (52 minutes on a 4-core CPU): `W=640 H=360 KEYW=640 SPP=2 film/make.sh film`. Better looking and slower: `W=1280 H=720 KEYW=1280 SPP=16`.
 
 ## How it is made
 
