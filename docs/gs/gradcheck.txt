@@ -1,0 +1,10 @@
+loss 0.502004, 40 of 40 splats visible; h=1e-6, central differences
+parameter      checked   |grad| max  max abs err   rel L2 err   median rel
+position           120    1.544e-02    3.296e-10    1.771e-08    3.132e-08
+log-scale          120    8.742e-03    3.042e-10    5.877e-08    1.420e-07
+quaternion         160    1.190e-02    2.302e-10    3.502e-08    1.431e-07
+opacity             40    2.287e-03    3.345e-10    1.306e-07    1.949e-07
+SH degree 0        120    2.908e-03    1.589e-10    8.593e-08    2.163e-07
+SH degree 1        360    3.542e-03    1.657e-10    8.239e-08    3.314e-07
+SH degree 2        600    4.884e-03    1.742e-10    9.104e-08    4.395e-07
+PASS (relative L2 < 1e-3)

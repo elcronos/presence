@@ -1,0 +1,355 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no" />
+    <title>Presence</title>
+    <meta
+      name="claude:search"
+      content="Presence is an interactive first-person 3D scene that runs in the browser with WebGPU. You sit on a sofa in a contemporary house on a summer afternoon, look at your hands and watch, stand up, slide open a glass door and walk to an olive tree in the garden. Photorealistic walkthrough, walking simulator, architectural visualisation."
+    />
+    <style>
+      :root {
+        --ink: #f4efe6;
+        --dim: rgba(244, 239, 230, 0.62);
+        --line: rgba(244, 239, 230, 0.18);
+        --panel: rgba(24, 21, 18, 0.78);
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        margin: 0;
+        height: 100%;
+        background: #14110e;
+        color: var(--ink);
+        font:
+          400 15px/1.5 'Avenir Next',
+          'Segoe UI',
+          system-ui,
+          sans-serif;
+        overflow: hidden;
+        overscroll-behavior: none;
+      }
+      canvas {
+        position: fixed;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        display: block;
+        touch-action: none;
+      }
+      #lines {
+        pointer-events: none;
+      }
+      .hidden {
+        display: none !important;
+      }
+      #start,
+      #pause {
+        position: fixed;
+        inset: 0;
+        display: grid;
+        place-items: center;
+        z-index: 5;
+        padding: 24px;
+        overflow: auto;
+      }
+      #start {
+        background: #14110e;
+        transition: opacity 1.4s;
+      }
+      #start.ready {
+        background: rgba(20, 17, 14, 0.34);
+        cursor: pointer;
+      }
+      #start.gone {
+        opacity: 0;
+        pointer-events: none;
+      }
+      #start div {
+        text-align: center;
+        max-width: 34em;
+      }
+      h1 {
+        font-weight: 300;
+        font-size: clamp(34px, 6vw, 64px);
+        margin: 0 0 0.3em;
+        letter-spacing: -0.01em;
+      }
+      #status {
+        color: var(--dim);
+        min-height: 3em;
+      }
+      #bar {
+        height: 1px;
+        width: 220px;
+        background: var(--line);
+        margin: 20px auto;
+      }
+      #bar i {
+        display: block;
+        height: 100%;
+        width: 0;
+        background: var(--ink);
+      }
+      #pause {
+        background: rgba(20, 17, 14, 0.45);
+      }
+      #pause form {
+        background: var(--panel);
+        border: 1px solid var(--line);
+        border-radius: 10px;
+        padding: 26px 30px;
+        width: min(720px, 100%);
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 10px 36px;
+        backdrop-filter: blur(18px);
+        -webkit-backdrop-filter: blur(18px);
+      }
+      #pause h2 {
+        grid-column: 1/-1;
+        font-weight: 400;
+        font-size: 24px;
+        margin: 0 0 6px;
+      }
+      #pause label {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 14px;
+        min-height: 34px;
+      }
+      #pause select,
+      #pause input[type='range'] {
+        width: 150px;
+        accent-color: var(--ink);
+      }
+      #pause select {
+        background: #2b2621;
+        color: var(--ink);
+        border: 1px solid var(--line);
+        border-radius: 5px;
+        padding: 5px;
+        font: inherit;
+      }
+      #pause dl {
+        grid-column: 1/-1;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+        gap: 4px 20px;
+        margin: 12px 0;
+        color: var(--dim);
+        font-size: 13px;
+      }
+      #pause dl div {
+        display: flex;
+        gap: 10px;
+      }
+      #pause dt {
+        color: var(--ink);
+        min-width: 58px;
+      }
+      #pause dd {
+        margin: 0;
+      }
+      button {
+        font: inherit;
+        color: var(--ink);
+        background: rgba(24, 21, 18, 0.5);
+        border: 1px solid var(--line);
+        border-radius: 6px;
+        padding: 9px 18px;
+        cursor: pointer;
+      }
+      button:focus-visible,
+      select:focus-visible,
+      input:focus-visible {
+        outline: 2px solid var(--ink);
+        outline-offset: 2px;
+      }
+      #row {
+        grid-column: 1/-1;
+        display: flex;
+        gap: 10px;
+        flex-wrap: wrap;
+      }
+      #hint {
+        position: fixed;
+        left: 50%;
+        bottom: 7vh;
+        transform: translateX(-50%);
+        padding: 7px 15px;
+        border-radius: 20px;
+        background: rgba(20, 17, 14, 0.42);
+        opacity: 0;
+        transition: opacity 0.5s;
+        pointer-events: none;
+        font-size: 14px;
+        white-space: nowrap;
+      }
+      #hint.on {
+        opacity: 1;
+      }
+      #hint b {
+        font-weight: 600;
+        margin-right: 6px;
+      }
+      #diag {
+        position: fixed;
+        left: 12px;
+        top: 12px;
+        font:
+          12px/1.45 ui-monospace,
+          Menlo,
+          Consolas,
+          monospace;
+        background: rgba(16, 14, 12, 0.72);
+        padding: 10px 12px;
+        border-radius: 6px;
+        white-space: pre;
+        pointer-events: none;
+        z-index: 3;
+      }
+      #touch {
+        position: fixed;
+        inset: 0;
+        z-index: 2;
+        pointer-events: none;
+      }
+      #stick {
+        position: absolute;
+        left: max(26px, env(safe-area-inset-left));
+        bottom: 26px;
+        width: 118px;
+        height: 118px;
+        border: 1px solid var(--line);
+        border-radius: 50%;
+        pointer-events: auto;
+        touch-action: none;
+      }
+      #stick i {
+        position: absolute;
+        left: 36px;
+        top: 36px;
+        width: 46px;
+        height: 46px;
+        border-radius: 50%;
+        background: rgba(244, 239, 230, 0.35);
+      }
+      #tb {
+        position: absolute;
+        right: max(22px, env(safe-area-inset-right));
+        bottom: 26px;
+        display: grid;
+        gap: 10px;
+        pointer-events: auto;
+      }
+      @media (max-width: 620px) {
+        #pause form {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <canvas id="view" aria-label="Interactive view of a living room and garden"></canvas>
+    <canvas id="lines" class="hidden"></canvas>
+    <div id="touch" class="hidden">
+      <div id="stick"><i></i></div>
+      <div id="tb">
+        <button data-k="KeyE">Use</button><button data-k="Space">Sit / stand</button
+        ><button data-k="KeyT">Watch</button><button data-k="Escape">Menu</button>
+      </div>
+    </div>
+    <div id="hint" role="status"></div>
+    <div id="diag" class="hidden"></div>
+    <div id="start">
+      <div>
+        <h1>Presence</h1>
+        <p id="status">Loading the house</p>
+        <div id="bar"><i></i></div>
+      </div>
+    </div>
+    <div id="pause" class="hidden">
+      <form onsubmit="return false;">
+        <h2>Paused</h2>
+        <label
+          >Quality
+          <select id="quality">
+            <option value="performance">Performance</option>
+            <option value="balanced">Balanced</option>
+            <option value="ultra">Ultra</option>
+            <option value="cinematic">Cinematic (slow)</option>
+          </select></label
+        >
+        <label>Volume <input id="volume" type="range" min="0" max="1" step=".05" /></label>
+        <label>Field of view <input id="fov" type="range" min="55" max="95" step="1" /></label>
+        <label>Look sensitivity <input id="sens" type="range" min=".3" max="2.5" step=".05" /></label>
+        <label>Breathing and sway <input id="sway" type="range" min="0" max="1.5" step=".05" /></label>
+        <label>Breath sound <input id="breath" type="range" min="0" max="2" step=".05" /></label>
+        <label>Motion blur (camera mode) <input id="blur" type="checkbox" /></label>
+        <label>Blinking <input id="blink" type="checkbox" /></label>
+        <label>Adjust resolution to hold frame rate <input id="adapt" type="checkbox" /></label>
+        <label>Tilt to look (phones) <input id="gyro" type="checkbox" /></label>
+        <dl>
+          <div>
+            <dt>Mouse</dt>
+            <dd>look</dd>
+          </div>
+          <div>
+            <dt>W A S D</dt>
+            <dd>walk</dd>
+          </div>
+          <div>
+            <dt>Shift</dt>
+            <dd>walk faster</dd>
+          </div>
+          <div>
+            <dt>E</dt>
+            <dd>use, hold for the door</dd>
+          </div>
+          <div>
+            <dt>Space</dt>
+            <dd>sit or stand</dd>
+          </div>
+          <div>
+            <dt>F</dt>
+            <dd>inspect object</dd>
+          </div>
+          <div>
+            <dt>H</dt>
+            <dd>look at hands</dd>
+          </div>
+          <div>
+            <dt>T</dt>
+            <dd>check the watch</dd>
+          </div>
+          <div>
+            <dt>C</dt>
+            <dd>eye or camera view</dd>
+          </div>
+          <div>
+            <dt>P</dt>
+            <dd>cinematic walk</dd>
+          </div>
+          <div>
+            <dt>F1</dt>
+            <dd>diagnostics</dd>
+          </div>
+          <div>
+            <dt>Esc</dt>
+            <dd>pause</dd>
+          </div>
+        </dl>
+        <div id="row">
+          <button id="resume">Resume</button><button id="cine">Play the cinematic walk</button
+          ><button id="full">Full screen</button><button id="film" class="hidden">Export 4K film</button>
+        </div>
+      </form>
+    </div>
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>

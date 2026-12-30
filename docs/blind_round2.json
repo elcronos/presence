@@ -1,0 +1,246 @@
+{
+ "key": {
+  "01": [
+   "render",
+   "05-sofa-fabric.jpg"
+  ],
+  "02": [
+   "real",
+   "small_empty_room_1_060.jpg"
+  ],
+  "03": [
+   "render",
+   "08-through-glass.jpg"
+  ],
+  "04": [
+   "real",
+   "suburban_garden_000.jpg"
+  ],
+  "05": [
+   "real",
+   "reading_room_060.jpg"
+  ],
+  "06": [
+   "real",
+   "suburban_garden_300.jpg"
+  ],
+  "07": [
+   "real",
+   "lythwood_lounge_060.jpg"
+  ],
+  "08": [
+   "real",
+   "glasshouse_interior_000.jpg"
+  ],
+  "09": [
+   "real",
+   "lythwood_lounge_000.jpg"
+  ],
+  "10": [
+   "render",
+   "02-hands.jpg"
+  ],
+  "11": [
+   "real",
+   "kiara_interior_060.jpg"
+  ],
+  "12": [
+   "render",
+   "12-grass.jpg"
+  ],
+  "13": [
+   "real",
+   "studio_garden_240.jpg"
+  ],
+  "14": [
+   "real",
+   "garden_nook_120.jpg"
+  ],
+  "15": [
+   "render",
+   "04-room.jpg"
+  ],
+  "16": [
+   "render",
+   "10-threshold.jpg"
+  ],
+  "17": [
+   "render",
+   "16-house.jpg"
+  ],
+  "18": [
+   "render",
+   "13-trunk.jpg"
+  ],
+  "19": [
+   "render",
+   "06-kitchen.jpg"
+  ],
+  "20": [
+   "render",
+   "01-seated.jpg"
+  ],
+  "21": [
+   "render",
+   "03-watch.jpg"
+  ],
+  "22": [
+   "real",
+   "symmetrical_garden_060.jpg"
+  ],
+  "23": [
+   "render",
+   "14-foliage.jpg"
+  ],
+  "24": [
+   "real",
+   "suburban_garden_240.jpg"
+  ]
+ },
+ "answers": [
+  {
+   "id": "01",
+   "verdict": "render",
+   "confidence": 96,
+   "evidence": "Cushion folds are smooth low-frequency deformation with no fine wrinkles; terracotta pillow has a hard faceted silhouette and its corner is a cut slab; throw edge is stacked extruded sheets"
+  },
+  {
+   "id": "02",
+   "verdict": "real",
+   "confidence": 97,
+   "evidence": "Moire on fine wall texture, blown-out balcony with bloom, rolled packaging on balcony floor, uneven curtain weave"
+  },
+  {
+   "id": "03",
+   "verdict": "render",
+   "confidence": 95,
+   "evidence": "Same shrub model repeated at even spacing on the fence; veiling haze over the tree; uniform lawn; spotless patio slabs"
+  },
+  {
+   "id": "04",
+   "verdict": "real",
+   "confidence": 98,
+   "evidence": "Varied mixed planting, sagging wires, stained precast wall, building with irregular gutters and pipes"
+  },
+  {
+   "id": "05",
+   "verdict": "real",
+   "confidence": 96,
+   "evidence": "Terrazzo with irregular chips and window reflections, scuffed leather armchair, fringed cushions, clipped exterior with colour fringing"
+  },
+  {
+   "id": "06",
+   "verdict": "real",
+   "confidence": 98,
+   "evidence": "Varied species with natural leaf scale, patchy lawn wear, irregular bed edge, cable lines"
+  },
+  {
+   "id": "07",
+   "verdict": "real",
+   "confidence": 95,
+   "evidence": "HDR-style clipped window, worn printed upholstery, chess set, carpet with traffic variation, pelmet pleat irregularity"
+  },
+  {
+   "id": "08",
+   "verdict": "real",
+   "confidence": 98,
+   "evidence": "Water spots and grime on old steel panes backlit by sun, chipped paint, creased pillowcases, uneven towel pile"
+  },
+  {
+   "id": "09",
+   "verdict": "real",
+   "confidence": 97,
+   "evidence": "Damp patches on wall, irregular stone and mortar, light leaking under door, sagging seat cushions"
+  },
+  {
+   "id": "10",
+   "verdict": "render",
+   "confidence": 98,
+   "evidence": "Mirror-like hand poses, plastic trousers without real creases, wood grain running continuously round table edge and stretched on legs, mug and magazine weakly grounded"
+  },
+  {
+   "id": "11",
+   "verdict": "real",
+   "confidence": 96,
+   "evidence": "Fleece pile with natural creases, cap and cable clutter, bent blind cords, HDR fringing at window"
+  },
+  {
+   "id": "12",
+   "verdict": "render",
+   "confidence": 93,
+   "evidence": "Separate sparse blades standing on a flat blurry brown ground with no thatch; identical clean pale leaves lying or floating on top"
+  },
+  {
+   "id": "13",
+   "verdict": "real",
+   "confidence": 96,
+   "evidence": "Weathered deck with worn paint, imperfect bead ring, coherent dappled shade, mixed plants and string lights"
+  },
+  {
+   "id": "14",
+   "verdict": "real",
+   "confidence": 97,
+   "evidence": "Continuous leaf litter, bark relief with lichen, tyre with debris, deep natural landscape"
+  },
+  {
+   "id": "15",
+   "verdict": "render",
+   "confidence": 97,
+   "evidence": "Flat noisy indirect light, objects weakly grounded, immaculate empty surfaces, downlights reduced to broken marks in ceiling, blobby sofa"
+  },
+  {
+   "id": "16",
+   "verdict": "render",
+   "confidence": 95,
+   "evidence": "Cloned shrubs at even spacing, trunk meets lawn with no root flare or soil, uniform short grass, square-cut bed edge"
+  },
+  {
+   "id": "17",
+   "verdict": "render",
+   "confidence": 97,
+   "evidence": "Figure stiff with moulded clothing and feet barely in the grass; smeared blurry glass reflection; featureless white wall; lawn stops in a perfect line"
+  },
+  {
+   "id": "18",
+   "verdict": "render",
+   "confidence": 94,
+   "evidence": "Bark is a stretched smeared texture on a smooth lump with jagged white highlight patches; identical white leaf chips scattered on grass"
+  },
+  {
+   "id": "19",
+   "verdict": "render",
+   "confidence": 97,
+   "evidence": "Lumpy sofa cushions with no seams or creases, patchy blotched wall light, black void beside cabinets, clean uniform surfaces"
+  },
+  {
+   "id": "20",
+   "verdict": "render",
+   "confidence": 95,
+   "evidence": "Curtain is a rigid regular zigzag extrusion with no cloth weight; cloned shrubs along fence; blurry patch in right-hand glass"
+  },
+  {
+   "id": "21",
+   "verdict": "render",
+   "confidence": 88,
+   "evidence": "Waxy uniform skin with painted-on veins and no arm hair; strap ends cut off and stands clear of the wrist; trousers smooth like rubber"
+  },
+  {
+   "id": "22",
+   "verdict": "real",
+   "confidence": 93,
+   "evidence": "Mowing stripes and worn patches, varied tree crowns, plant labels in the rose bed, slightly ghosted panorama blending at stone steps"
+  },
+  {
+   "id": "23",
+   "verdict": "render",
+   "confidence": 87,
+   "evidence": "Leaves are stiff flat identical blades in repeated clusters; branches smooth uniform tubes with soft streaked bark; no twig hierarchy"
+  },
+  {
+   "id": "24",
+   "verdict": "real",
+   "confidence": 97,
+   "evidence": "Lawn colour mottling and fallen leaves, trampoline and slide clutter, citrus with natural leaf gloss, distant roofs and wire"
+  }
+ ]
+}

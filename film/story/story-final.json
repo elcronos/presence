@@ -1,0 +1,215 @@
+{
+ "caption": [
+  "This is a 3D rendering",
+  "Not filmed, and not AI-generated video"
+ ],
+ "cx": 0.485,
+ "parts": [
+  {
+   "kind": "film",
+   "film": "film/out/film.mp4",
+   "from": 4.9,
+   "to": 8.7083,
+   "center": [
+    [
+     4.9,
+     0.4
+    ],
+    [
+     6.3,
+     0.42
+    ],
+    [
+     6.9,
+     0.485
+    ]
+   ],
+   "still": "opening",
+   "at": 3.5
+  },
+  {
+   "kind": "slider",
+   "pictures": [
+    "film/story/pictures/final.jpg",
+    "film/story/pictures/materials.jpg",
+    "film/story/pictures/solid.jpg",
+    "film/story/pictures/triangles.jpg"
+   ],
+   "labels": [
+    "Final render",
+    "Materials",
+    "Solid",
+    "Triangles"
+   ],
+   "seconds": 9
+  },
+  {
+   "kind": "words",
+   "picture": "film/story/pictures/v01_a.jpg",
+   "label": "Version 1",
+   "head": "Score: 2.5 out of 10",
+   "sub": "from AI critics who weren't told which pictures were real",
+   "quotes": [
+    "It looks like an unfinished showroom: spotless orange walls, a printed-looking floor and a plant that is almost black.",
+    "The plant is almost a black cut-out against an orange wall, and the room is empty and spotless."
+   ],
+   "seconds": 7.5
+  },
+  {
+   "kind": "evolve",
+   "seconds": 2.9,
+   "who": "AI critic",
+   "versions": [
+    {
+     "picture": "film/story/pictures/v02_a.jpg",
+     "label": "Version 2",
+     "score": 2.7,
+     "quote": "The curtain looks like folded cardboard, and everything has the same orange-brown tint. It reads as computer-made immediately."
+    },
+    {
+     "picture": "film/story/pictures/v03_a.jpg",
+     "label": "Version 3",
+     "score": 3.9,
+     "quote": "The room is murky and too bare, and the floorboards look like clean printed strips with no wear."
+    },
+    {
+     "picture": "film/story/pictures/v04_a.jpg",
+     "label": "Version 4",
+     "score": 4.7,
+     "quote": "The battered box and knotty floor help, but the objects look placed one by one, and the curtain hangs stiffly."
+    },
+    {
+     "picture": "film/story/pictures/v06_a.jpg",
+     "label": "Version 5",
+     "score": 5.4,
+     "quote": "The fallen boot looks like a limp sock, and everything on the floor seems placed there one item at a time."
+    },
+    {
+     "picture": "film/story/pictures/v08_a.jpg",
+     "label": "Version 6",
+     "score": 5.9,
+     "quote": "The chair is lovely, but it sits on a rug that looks like a grey cut-out laid on the floor."
+    },
+    {
+     "picture": "film/story/pictures/v09_a.jpg",
+     "label": "Version 7",
+     "score": 6.1,
+     "quote": "The leather chair is lovely, but the flat grey rug and smooth green boots look like unfinished models."
+    },
+    {
+     "picture": "film/story/pictures/v10_a.jpg",
+     "label": "Version 8",
+     "score": 6.7,
+     "quote": "The chair and striped rug nearly convince me, but the books balance oddly and the plant pot has no soil."
+    },
+    {
+     "picture": "film/story/pictures/v11_a.jpg",
+     "label": "Version 9",
+     "score": 7.3,
+     "quote": "This nearly fools me: creased leather, soil and leaning books feel right. The washed-out garden and overly tidy arrangement still give it away.",
+     "best": true,
+     "seconds": 4.6
+    }
+   ]
+  },
+  {
+   "kind": "scores",
+   "seconds": 8.5,
+   "title": "Same view, nine versions",
+   "sub": [
+    "Average of two AI critics, shown every version together",
+    "with real photos mixed in, in random order"
+   ],
+   "low": 2,
+   "points": [
+    [
+     "1",
+     2.5
+    ],
+    [
+     "2",
+     2.7
+    ],
+    [
+     "3",
+     3.9
+    ],
+    [
+     "4",
+     4.7
+    ],
+    [
+     "5",
+     5.4
+    ],
+    [
+     "6",
+     5.9
+    ],
+    [
+     "7",
+     6.1
+    ],
+    [
+     "8",
+     6.7
+    ],
+    [
+     "9",
+     7.3
+    ]
+   ],
+   "real": 9.7,
+   "foot": "Still short of a real photo. What gives it away?"
+  },
+  {
+   "kind": "film",
+   "film": "film/out/film.mp4",
+   "from": 0,
+   "to": 30,
+   "center": [
+    [
+     0,
+     0.42
+    ],
+    [
+     2.2,
+     0.5
+    ],
+    [
+     4.9,
+     0.4
+    ],
+    [
+     6.3,
+     0.42
+    ],
+    [
+     6.9,
+     0.485
+    ],
+    [
+     9.4,
+     0.485
+    ],
+    [
+     10.0,
+     0.45
+    ],
+    [
+     14.0,
+     0.5
+    ],
+    [
+     25.5,
+     0.5
+    ],
+    [
+     27.7,
+     0.6
+    ]
+   ],
+   "label": "The full walk"
+  }
+ ]
+}

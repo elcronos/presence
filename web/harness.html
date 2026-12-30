@@ -1,0 +1,57 @@
+<!doctype html><meta charset="utf8" />
+<body style="margin: 0; background: #000">
+  <canvas id="c" width="960" height="540" style="width: 960px; height: 540px"></canvas>
+  <script type="module">
+    import { Renderer } from './engine/renderer.js';
+    import { loadSim } from './engine/sim.js';
+    import * as M from './engine/m4.js';
+    const r = (window.r = new Renderer(document.getElementById('c')));
+    window.M = M;
+    r.view = new URLSearchParams(location.search).get('view');
+    window.ready = (async () => {
+      const t = performance.now();
+      window.sim = await loadSim('./sim/', 7);
+      await r.init('./assets/');
+      if (new URLSearchParams(location.search).get('cap') !== '0') await r.loadCapture('./assets/room.pbin');
+      return Math.round(performance.now() - t);
+    })().catch((e) => {
+      window.fail = String(e.stack || e);
+      throw e;
+    });
+    const c2 = document.createElement('canvas');
+    // n jittered frames at a frozen or running clock, returns a JPEG data URL of the last one
+    window.shot = async (o) => {
+      r.scale = o.scale || 1;
+      r.fov = o.fov || 74;
+      r.ev = o.ev || 0;
+      r.cine = o.cine || 0;
+      r.resize(o.w || 960, o.h || 540);
+      if (o.cut !== false) r.first = true;
+      let im;
+      const n = o.n || 8;
+      for (let i = 0; i < n; i++) {
+        if (o.dt) sim.advance(o.dt);
+        const s = sim.state();
+        if (o.eye) s.camera = M.lookAt(o.eye, o.at);
+        if (o.eye) {
+          s.hideBody = !o.body;
+          s.showHead = !o.noHead;
+          s.focusDist = Math.hypot(...o.eye.map((v, i) => v - o.at[i]));
+        }
+        if (i == 0 && o.cut !== false) s.resetExposure = true;
+        if (i < n - 1) {
+          const t =
+            window.ot?.width === r.ow && window.ot.height === r.oh
+              ? window.ot
+              : (window.ot = r.d.createTexture({ size: [r.ow, r.oh], format: 'rgba8unorm', usage: 16 | 4 }));
+          r.render(s, o.dt || 0, t.createView());
+          await r.d.queue.onSubmittedWorkDone();
+        } else im = await r.grab(s, o.dt || 0);
+      }
+      c2.width = im.width;
+      c2.height = im.height;
+      c2.getContext('2d').putImageData(im, 0, 0);
+      return c2.toDataURL('image/jpeg', 0.93);
+    };
+  </script>
+</body>

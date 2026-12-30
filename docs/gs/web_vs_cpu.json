@@ -1,0 +1,217 @@
+{
+ "renderer": "SwiftShader (software WebGPU)",
+ "views": [
+  {
+   "view": "test_000",
+   "cat": "seated",
+   "visible": 322542,
+   "sorted": true,
+   "ms": 16658,
+   "psnr_vs_cpu": 72.86,
+   "max_abs": 0.0303,
+   "mean_rel_depth_err": 0.000646
+  },
+  {
+   "view": "test_001",
+   "cat": "seated",
+   "visible": 298647,
+   "sorted": true,
+   "ms": 22284,
+   "psnr_vs_cpu": 74.22,
+   "max_abs": 0.009,
+   "mean_rel_depth_err": 0.00063
+  },
+  {
+   "view": "test_002",
+   "cat": "seated",
+   "visible": 292691,
+   "sorted": true,
+   "ms": 22405,
+   "psnr_vs_cpu": 77.4,
+   "max_abs": 0.0099,
+   "mean_rel_depth_err": 0.000714
+  },
+  {
+   "view": "test_003",
+   "cat": "standing",
+   "visible": 295432,
+   "sorted": true,
+   "ms": 10649,
+   "psnr_vs_cpu": 73.29,
+   "max_abs": 0.0109,
+   "mean_rel_depth_err": 0.00065
+  },
+  {
+   "view": "test_004",
+   "cat": "standing",
+   "visible": 246983,
+   "sorted": true,
+   "ms": 5987,
+   "psnr_vs_cpu": 76.62,
+   "max_abs": 0.0384,
+   "mean_rel_depth_err": 0.000724
+  },
+  {
+   "view": "test_005",
+   "cat": "standing",
+   "visible": 237549,
+   "sorted": true,
+   "ms": 5791,
+   "psnr_vs_cpu": 75.21,
+   "max_abs": 0.0241,
+   "mean_rel_depth_err": 0.00068
+  },
+  {
+   "view": "test_006",
+   "cat": "lateral",
+   "visible": 272490,
+   "sorted": true,
+   "ms": 6577,
+   "psnr_vs_cpu": 74.02,
+   "max_abs": 0.0079,
+   "mean_rel_depth_err": 0.000721
+  },
+  {
+   "view": "test_007",
+   "cat": "lateral",
+   "visible": 285558,
+   "sorted": true,
+   "ms": 7102,
+   "psnr_vs_cpu": 68.3,
+   "max_abs": 0.0862,
+   "mean_rel_depth_err": 0.000693
+  },
+  {
+   "view": "test_008",
+   "cat": "lateral",
+   "visible": 68663,
+   "sorted": true,
+   "ms": 1831,
+   "psnr_vs_cpu": 77.6,
+   "max_abs": 0.0041,
+   "mean_rel_depth_err": 0.000582
+  },
+  {
+   "view": "test_009",
+   "cat": "closeup",
+   "visible": 103727,
+   "sorted": true,
+   "ms": 2572,
+   "psnr_vs_cpu": 77.89,
+   "max_abs": 0.0095,
+   "mean_rel_depth_err": 0.000641
+  },
+  {
+   "view": "test_010",
+   "cat": "closeup",
+   "visible": 60208,
+   "sorted": true,
+   "ms": 1633,
+   "psnr_vs_cpu": 73.18,
+   "max_abs": 0.0169,
+   "mean_rel_depth_err": 0.000519
+  },
+  {
+   "view": "test_011",
+   "cat": "closeup",
+   "visible": 45818,
+   "sorted": true,
+   "ms": 1337,
+   "psnr_vs_cpu": 79.93,
+   "max_abs": 0.0078,
+   "mean_rel_depth_err": 0.000516
+  },
+  {
+   "view": "test_012",
+   "cat": "unusual",
+   "visible": 225409,
+   "sorted": true,
+   "ms": 5849,
+   "psnr_vs_cpu": 74.62,
+   "max_abs": 0.0084,
+   "mean_rel_depth_err": 0.00058
+  },
+  {
+   "view": "test_013",
+   "cat": "unusual",
+   "visible": 170762,
+   "sorted": true,
+   "ms": 4354,
+   "psnr_vs_cpu": 77.36,
+   "max_abs": 0.0111,
+   "mean_rel_depth_err": 0.0006
+  },
+  {
+   "view": "test_014",
+   "cat": "unusual",
+   "visible": 275666,
+   "sorted": true,
+   "ms": 8397,
+   "psnr_vs_cpu": 74.83,
+   "max_abs": 0.0248,
+   "mean_rel_depth_err": 0.000708
+  },
+  {
+   "view": "test_015",
+   "cat": "doorway",
+   "visible": 97724,
+   "sorted": true,
+   "ms": 2963,
+   "psnr_vs_cpu": 79.01,
+   "max_abs": 0.0085,
+   "mean_rel_depth_err": 0.000547
+  },
+  {
+   "view": "test_016",
+   "cat": "doorway",
+   "visible": 190968,
+   "sorted": true,
+   "ms": 6514,
+   "psnr_vs_cpu": 79.17,
+   "max_abs": 0.0089,
+   "mean_rel_depth_err": 0.000644
+  },
+  {
+   "view": "test_017",
+   "cat": "doorway",
+   "visible": 180902,
+   "sorted": true,
+   "ms": 7355,
+   "psnr_vs_cpu": 79.27,
+   "max_abs": 0.0153,
+   "mean_rel_depth_err": 0.000628
+  }
+ ],
+ "occlusion": {
+  "walls": [
+   {
+    "wallDepth": 0.3,
+    "splatsInFrontPx": 0,
+    "keptFraction": null,
+    "splatsBehindPx": 88699,
+    "hiddenFraction": 1,
+    "untouchedHalfMaxDiff": 0.0146484375
+   },
+   {
+    "wallDepth": 2,
+    "splatsInFrontPx": 2864,
+    "keptFraction": 1,
+    "splatsBehindPx": 76061,
+    "hiddenFraction": 1,
+    "untouchedHalfMaxDiff": 0.001953125
+   },
+   {
+    "wallDepth": 3,
+    "splatsInFrontPx": 20932,
+    "keptFraction": 1,
+    "splatsBehindPx": 60187,
+    "hiddenFraction": 1,
+    "untouchedHalfMaxDiff": 0.0146484375
+   }
+  ],
+  "depthMerge": {
+   "pixels": 181681,
+   "maxRelErr": 7.290463342022146e-08
+  }
+ }
+}

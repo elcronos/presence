@@ -1,0 +1,76 @@
+{
+ "first_set": {
+  "note": "Two fresh AI critics, 2026-12-28, same 11 pictures in different random orders: eight versions of the reading corner and three real photos. They were not told which or how many were real.",
+  "caveats": [
+   "Critic A recognised the three photos as likely Mip-NeRF 360 scenes.",
+   "Critic B had seen background notes that mention a project comparing renders with photos.",
+   "Eight pictures share one viewpoint, so they can be spotted as a group.",
+   "Round 13 (v05) and round 14 to 15 in-betweens were not all included: v05 and v07 were left out to keep the set small."
+  ],
+  "A": {
+   "v01": 3.1,
+   "v02": 3.8,
+   "v03": 4.8,
+   "v04": 5.9,
+   "v06": 6.3,
+   "v08": 6.9,
+   "v09": 6.7,
+   "v10": 7.5,
+   "real": [
+    9.7,
+    9.6,
+    9.8
+   ]
+  },
+  "B": {
+   "v01": 3.1,
+   "v02": 3.9,
+   "v03": 5.0,
+   "v04": 5.7,
+   "v06": 6.4,
+   "v08": 6.8,
+   "v09": 6.5,
+   "v10": 7.1,
+   "real": [
+    9.6,
+    9.5,
+    9.7
+   ]
+  }
+ },
+ "second_set": {
+  "note": "Two more fresh critics, 2026-12-28 11:00 UTC, all nine versions plus three real photos, different random orders, not told which or how many were real. This is the set used in the video, because it is the only one that holds every version.",
+  "C": {
+   "v01": 2.8,
+   "v02": 2.4,
+   "v03": 3.7,
+   "v04": 4.7,
+   "v06": 5.4,
+   "v08": 5.8,
+   "v09": 6.0,
+   "v10": 6.5,
+   "v11": 7.1,
+   "real": [
+    9.8,
+    9.7,
+    9.6
+   ]
+  },
+  "D": {
+   "v01": 2.2,
+   "v02": 3.0,
+   "v03": 4.0,
+   "v04": 4.7,
+   "v06": 5.4,
+   "v08": 6.0,
+   "v09": 6.1,
+   "v10": 6.9,
+   "v11": 7.4,
+   "real": [
+    9.7,
+    9.8,
+    9.6
+   ]
+  }
+ }
+}

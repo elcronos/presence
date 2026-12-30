@@ -1,0 +1,178 @@
+{
+ "views": [
+  {
+   "view": "test_000",
+   "cat": "seated",
+   "psnr": 17.429119414560233,
+   "ssim": 0.7368780069209974,
+   "hole_fraction": 0.0,
+   "haze_fraction_sky": 0.0
+  },
+  {
+   "view": "test_001",
+   "cat": "seated",
+   "psnr": 16.792060712446336,
+   "ssim": 0.7095629510519271,
+   "hole_fraction": 0.0,
+   "haze_fraction_sky": 0.0
+  },
+  {
+   "view": "test_002",
+   "cat": "seated",
+   "psnr": 18.70425367441717,
+   "ssim": 0.835502929438581,
+   "hole_fraction": 0.0,
+   "haze_fraction_sky": 0.0
+  },
+  {
+   "view": "test_003",
+   "cat": "standing",
+   "psnr": 16.641694822621616,
+   "ssim": 0.7041916940648303,
+   "hole_fraction": 0.0,
+   "haze_fraction_sky": 0.0
+  },
+  {
+   "view": "test_004",
+   "cat": "standing",
+   "psnr": 19.869698772444938,
+   "ssim": 0.8198285936259322,
+   "hole_fraction": 0.0,
+   "haze_fraction_sky": 0.0
+  },
+  {
+   "view": "test_005",
+   "cat": "standing",
+   "psnr": 17.11225024373973,
+   "ssim": 0.7623803498831359,
+   "hole_fraction": 0.0,
+   "haze_fraction_sky": 0.0
+  },
+  {
+   "view": "test_006",
+   "cat": "lateral",
+   "psnr": 20.166625711940988,
+   "ssim": 0.8155970365566638,
+   "hole_fraction": 0.0,
+   "haze_fraction_sky": 0.0
+  },
+  {
+   "view": "test_007",
+   "cat": "lateral",
+   "psnr": 17.755687545783378,
+   "ssim": 0.780845760968539,
+   "hole_fraction": 0.0,
+   "haze_fraction_sky": 0.0
+  },
+  {
+   "view": "test_008",
+   "cat": "lateral",
+   "psnr": 17.660943607055955,
+   "ssim": 0.7281359548414814,
+   "hole_fraction": 0.0,
+   "haze_fraction_sky": 0.0
+  },
+  {
+   "view": "test_009",
+   "cat": "closeup",
+   "psnr": 22.420270287274036,
+   "ssim": 0.7248920597857937,
+   "hole_fraction": 0.0,
+   "haze_fraction_sky": 0.0
+  },
+  {
+   "view": "test_010",
+   "cat": "closeup",
+   "psnr": 27.885354936417727,
+   "ssim": 0.9302579884249302,
+   "hole_fraction": 0.0,
+   "haze_fraction_sky": 0.0
+  },
+  {
+   "view": "test_011",
+   "cat": "closeup",
+   "psnr": 16.934029987028502,
+   "ssim": 0.6610617506399017,
+   "hole_fraction": 0.0,
+   "haze_fraction_sky": 0.0
+  },
+  {
+   "view": "test_012",
+   "cat": "unusual",
+   "psnr": 16.93110613512102,
+   "ssim": 0.7243515777009545,
+   "hole_fraction": 0.0,
+   "haze_fraction_sky": 0.0
+  },
+  {
+   "view": "test_013",
+   "cat": "unusual",
+   "psnr": 27.46596521550618,
+   "ssim": 0.880161527399646,
+   "hole_fraction": 0.0,
+   "haze_fraction_sky": 0.0
+  },
+  {
+   "view": "test_014",
+   "cat": "unusual",
+   "psnr": 17.721820225836396,
+   "ssim": 0.7631700705473748,
+   "hole_fraction": 0.0,
+   "haze_fraction_sky": 0.0
+  },
+  {
+   "view": "test_015",
+   "cat": "doorway",
+   "psnr": 22.08363099254862,
+   "ssim": 0.7610064303785615,
+   "hole_fraction": 0.0,
+   "haze_fraction_sky": 0.0
+  },
+  {
+   "view": "test_016",
+   "cat": "doorway",
+   "psnr": 29.679047983779512,
+   "ssim": 0.9098444847685516,
+   "hole_fraction": 0.0,
+   "haze_fraction_sky": 0.0
+  },
+  {
+   "view": "test_017",
+   "cat": "doorway",
+   "psnr": 28.222735336402486,
+   "ssim": 0.9161319752765732,
+   "hole_fraction": 0.0,
+   "haze_fraction_sky": 0.0
+  }
+ ],
+ "categories": {
+  "seated": {
+   "psnr": 17.641811267141247,
+   "ssim": 0.7606479624705017
+  },
+  "standing": {
+   "psnr": 17.87454794626876,
+   "ssim": 0.762133545857966
+  },
+  "lateral": {
+   "psnr": 18.527752288260107,
+   "ssim": 0.7748595841222281
+  },
+  "closeup": {
+   "psnr": 22.41321840357342,
+   "ssim": 0.7720705996168752
+  },
+  "unusual": {
+   "psnr": 20.706297192154533,
+   "ssim": 0.7892277252159917
+  },
+  "doorway": {
+   "psnr": 26.66180477091021,
+   "ssim": 0.8623276301412287
+  }
+ },
+ "mean": {
+  "psnr": 20.63757197805138,
+  "ssim": 0.7868778412374653
+ }
+}

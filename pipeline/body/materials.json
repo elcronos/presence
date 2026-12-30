@@ -1,0 +1,21 @@
+{"textures":{
+ "hand":{"albedo":"body_hand_albedo.jpg","normal":"body_hand_normal.jpg","orm":"body_hand_orm.jpg","wrap":"clamp"},
+ "arm":{"albedo":"body_arm_albedo.jpg","normal":"body_arm_normal.jpg","orm":"body_arm_orm.jpg","wrap":"clamp"},
+ "body":{"albedo":"body_skin_albedo.jpg","normal":"body_skin_normal.jpg","wrap":"clamp"},
+ "shirt":{"albedo":"body_linen_albedo.webp","normal":"body_linen_normal.jpg","orm":"body_linen_orm.jpg","wrap":"repeat"},
+ "trousers":{"albedo":"body_twill_albedo.webp","normal":"body_twill_normal.jpg","orm":"body_twill_orm.jpg","wrap":"repeat"},
+ "hair":{"albedo":"body_hair_albedo.webp","wrap":"clamp"},"hair_brow":{"albedo":"body_brow_albedo.webp","wrap":"clamp"},
+ "eye":{"albedo":"body_eye_albedo.webp","wrap":"clamp"},"watch_dial":{"albedo":"body_dial_albedo.webp","wrap":"clamp"},
+ "watch_strap":{"albedo":"body_leather_albedo.webp","normal":"body_leather_normal.jpg","wrap":"repeat"}},
+"ormLayout":"R cavity/ambient occlusion, G roughness, B subsurface scatter strength (skin only)",
+"materials":{
+ "skin":{"ior":1.4,"scatterRadiusMm":[3.0,1.0,0.6],"roughnessIfNoOrm":0.5},"nail":{"ior":1.5,"scatterRadiusMm":[1.5,0.6,0.4]},
+ "shirt":{"doubleSided":true,"transmission":0.25,"note":"thin linen, let some light through"},"trousers":{"doubleSided":true,"transmission":0.05},
+ "button":{"baseColorLinear":[0.62,0.56,0.46],"roughness":0.28},"thread":{"baseColorLinear":[0.55,0.50,0.40],"roughness":0.85},
+ "thread_dark":{"baseColorLinear":[0.30,0.26,0.20],"roughness":0.85},
+ "hair_fine":{"baseColorLinear":[0.10,0.055,0.028],"roughness":0.45,"doubleSided":true,"note":"0.07 mm wide strands; fade out beyond 0.8 m, skip in shadow maps"},
+ "hair":{"alphaMask":true,"cutoff":0.4,"doubleSided":true,"roughness":0.45},"hair_brow":{"alphaMask":true,"cutoff":0.4,"doubleSided":true,"roughness":0.5},"eye":{"roughness":0.05,"ior":1.38},
+ "watch_metal":{"baseColorLinear":[0.62,0.60,0.57],"metallic":1,"roughness":0.08,"note":"polished steel"},"watch_brushed":{"baseColorLinear":[0.58,0.56,0.53],"metallic":1,"roughness":0.32,"anisotropy":0.6,"note":"brushed steel, grain along tan"},
+ "watch_dial":{"roughness":0.5},"watch_glass":{"transmission":1,"thin":true,"ior":1.77,"roughness":0.0,"note":"single outer sapphire surface; render as thin clear coat with AR, not as a refracting solid"},
+ "watch_strap":{"roughness":0.55},"watch_thread":{"baseColorLinear":[0.50,0.40,0.27],"roughness":0.85},
+ "watch_hand_h":{"baseColorLinear":[0.05,0.07,0.16],"metallic":1,"roughness":0.18},"watch_hand_m":{"baseColorLinear":[0.05,0.07,0.16],"metallic":1,"roughness":0.18},"watch_hand_s":{"baseColorLinear":[0.05,0.07,0.16],"metallic":1,"roughness":0.18}}}

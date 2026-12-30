@@ -1,0 +1,11 @@
+build/
+node_modules/
+dist/
+__pycache__/
+.venv/
+film/out/
+# baked files over 100 MB, see docs/INTERACTIVE.md
+web/assets/env.pbin
+web/assets/light.pbin
+web/assets/lite/
+.DS_Store
